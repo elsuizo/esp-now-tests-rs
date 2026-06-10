@@ -17,6 +17,7 @@ use esp_println::println;
 use esp_radio::esp_now::{
     EspNowManager, EspNowReceiver, EspNowSender, PeerInfo, BROADCAST_ADDRESS,
 };
+// TODO(elsuizo: 2026-06-10): ver que mas se puede hacer con esto
 #[panic_handler]
 fn panic(_: &core::panic::PanicInfo) -> ! {
     loop {}
